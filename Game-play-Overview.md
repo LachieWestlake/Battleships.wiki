@@ -1,1 +1,1 @@
-In this game, the player will be able to select a point on a grid of the enemy battlefield, each turn, which will cause an 'attack' on that spot. 
+In this game, the player will be able to select a point on a grid of the enemy battlefield, each turn, which will cause an 'attack' on that spot. The player will be able to see if that attack was a hit or a miss via visual clues.
