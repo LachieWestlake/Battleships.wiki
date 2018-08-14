@@ -1,0 +1,1 @@
+In this game, the player will be able to select a point on a grid of the enemy battlefield, each turn, which will cause an 'attack' on that spot. 
