@@ -19,4 +19,4 @@ Functional Errors and Bugs
 <i>Fixing the first error with the placing of ships should fix this problem</i>
 -	You can hit the play button before placing all the ships even if it goes invisible
 -	It says ‘The AI destroyed the enemy’s aircraft carrier’ instead of your carrier
--	The grid coordinates when attacking/destroying a ship a wrong/off by [1,1]
+-	The grid coordinates when attacking/destroying a ship are wrong/off by [1,1]
