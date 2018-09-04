@@ -21,4 +21,4 @@ Functional Errors and Bugs
 
 <i>When pressing the play button (the position where the play button would be as it is not visible until all ships are deployed) with an undeployed ship equipped, the game attempts to place the ship 3 rows below the top of the board in line with the mouse position (due to the first error) and if there are no ships present at that spot the ship is deployed there and the game starts.</i>
 -	It says ‘The AI destroyed the enemy’s aircraft carrier’ instead of your carrier
--	The grid coordinates when attacking/destroying a ship are wrong/off by [1,1]
+-	The grid coordinates when attacking/destroying a ship are wrong/off by [1,0]
