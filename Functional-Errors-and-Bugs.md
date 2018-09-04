@@ -20,7 +20,7 @@ Functional Errors and Bugs
 -	You can hit the play button before placing all the ships even if it goes invisible
 
 <i>When pressing the play button (the position where the play button would be as it is not visible until all ships are deployed) with an undeployed ship equipped, the game attempts to place the ship 3 rows below the top of the board in line with the mouse position (due to the first error) and if there are no ships present at that spot the ship is deployed there and the game starts.</i>
--	It says ‘The AI destroyed the enemy’s aircraft carrier’ instead of your carrier
+-	It says ‘The AI destroyed the enemy’s aircraft <i>ShipName</i>’ instead of 'The enemy destroyed your <i>ShipName</i>' when the AI destroy's one of the human player's battleships
 -	The grid coordinates when attacking/destroying a ship are wrong/off by [1,1]
 
 <i>The grid starts with [0,0] in the top-left corner. Though this may not have been an bug, it would be better for the grid to start at [1,1]</i>
