@@ -16,4 +16,4 @@ Functional Errors and Bugs
 -	You can hit the play button before placing all the ships even if it goes invisible
 -	It says ‘The AI destroyed the enemy’s aircraft carrier’ instead of your carrier
 -	The grid coordinates when attacking/destroying a ship a wrong/off by [1,1]
--       The field for inputting your highscore is too small for 3 letters
+-	The field for inputting your highscore is too small for 3 letters
