@@ -1,0 +1,1 @@
+The documentation in this file is clear and easy to understand. It includes summaries of each file at the start of each page as well as comments explaining what that page does. The more complicated functions have clear descriptions that explain what the function does and how it works. However, the code fails to list BUG, FIXME or TODO comments. 
